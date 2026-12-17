@@ -44,3 +44,9 @@ streamlit run app.py
 ```
 
 Built for Python 3.12 and deployed on Streamlit Community Cloud.
+
+## License
+
+Copyright (c) 2026 Obinna Charles Asinugo. All rights reserved.
+
+This is proprietary software. No permission is granted to copy, modify, distribute or use it without written permission. See [LICENSE](LICENSE).
